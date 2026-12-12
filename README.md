@@ -1,41 +1,58 @@
-<h1 align="center">Hey! Shiva here. :smiley:</h1>
+<div align="center">
 
-<p align="center">
-<a href="mailto:shivanirudh2001@gmail.com" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/gmail.svg" alt = "Shivanirudh" height = "30" width = "30" /></a>
-<a href="https://www.linkedin.com/in/shivanirudh-s-g/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="shiv-anirudh" height="30" width="30" /></a>
-<!-- <a href="https://fb.com/shivanirudh s g" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="shivanirudh" height="30" width="30" /></a> -->
-<!-- <a href="https://instagram.com/shivanirudh" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="shiv_anirudh" height="30" width="30" /></a> -->
-<!-- <a href="https://www.hackerrank.com/shivanirudh2001" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/hackerrank.svg" alt="shivanirudh2001" height="30" width="30" /></a> -->
-</p>
-<p align="left">
- R, python, javascript, shiny, dplyr, purrr, ditto, ggplot, d3, canvas, spark, sawk, pyspark, sparklyR, lodash, lazy, bootstrap, jupyter, vulpix, git, flask, numpy, pandas, feebas, scikit, bgm, bayes, h20.ai, sparkling-water, tensorflow, keras, onyx, ekans, hadoop, scala, unity, gc, metapod, c#/c++, krebase, neo4j.
-<br> I typically ask recruiters to point out which of these are pokemon.
-<!-- <img src="https://media.giphy.com/media/fns1AVKMOc20U/giphy.gif" width="200" height="200" align="right" /> -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Shivanirudh S G, data scientist. I build machine learning that has to work outside the notebook." width="100%">
+</picture>
 
-<p>
-<h3 align="left">About me:</h3>
-I am currently a Data Scientist at <a href="https://www.jpmorganchase.com/">JPMorganChase</a>. I completed my Masters from <a href="https://www.iiitb.ac.in/">IIIT Bangalore</a> in <b>Computer Science and Engineering</b>. I am interested in the fields of <b>Machine Learning</b>, <b>Data Science</b>, <b>Reinforcement Learning/> and <b>Natural Language Processing</b>. Feel free to contact me for project collaborations and Open Source contributions. :)<br>For more information, check out my portfolio website at <a href="https://shivanirudh.github.io">shivanirudh.github.io</a>. 
+**[Portfolio](https://shivanirudh.github.io)** · [LinkedIn](https://www.linkedin.com/in/shivanirudh-s-g/) · [Email](mailto:shivanirudh2001@gmail.com) · [X](https://x.com/shivanirudh4)
 
-<h3 align="left">Github Stats:</h3>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shivanirudh&show_icons=true&locale=en&layout=compact" alt="shivanirudh" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shivanirudh&show_icons=true&locale=en" alt="shivanirudh" /></p>
+Hey! Shiva here. I'm a data scientist at [J.P. Morgan](https://www.jpmorganchase.com/), where I build RAG systems that help people find data across the organisation, and the agentic framework around them. I finished my M.Tech in Computer Science (AI/ML) at [IIIT Bangalore](https://www.iiitb.ac.in/) in 2025. Before that: an AI health-data tool at Everwell, and client-facing ML at Mad Street Den.
 
+I like problems where the model is the easy part: messy data, real users, and consequences when it's wrong.
 
+### What I'm into
 
+- **LLMs, RAG & agents.** Retrieval and agentic systems at work; earlier, LLMs in clinical workflows (Nikshay, FillFast).
+- **Reinforcement learning.** Safety-aware control, from a constrained Soft Actor-Critic to an artificial-pancreas controller.
+- **Uncertainty modelling.** Bayesian methods that tell you when a model doesn't know.
+- **Audio & music ML.** Raaga.ai: recognising Carnatic raagas straight from audio.
 
+<div align="center">
+  <img src="assets/belief.svg" alt="A wide, flat belief curve sharpening around a hidden value as observations arrive." width="640"><br>
+  <sub>A belief narrowing as evidence arrives. <a href="https://shivanirudh.github.io/#bayes-demo">Try it live →</a></sub>
+</div>
 
-<!--
-**Shivanirudh/Shivanirudh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Selected work
 
-Here are some ideas to get you started:
+| Project | What it is | Links |
+| --- | --- | --- |
+| **FillFast** | An AI-powered Chrome extension that pulls data out of electronic medical records and pre-fills forms. Piloted at two hospitals in Bangalore. | [Paper](https://doi.org/10.21955/gatesopenres.1117195.1) |
+| **Bayesian uncertainty for book-genre classification** | Co-authored research on a classifier that says how sure it is, not just what it thinks. IEEE IAICT 2022. | [Paper](https://ieeexplore.ieee.org/document/9887417) |
+| **Soft Actor-Critic variation** | Soft Actor-Critic combined with safety constraints and domain knowledge; promising on the Pendulum environment. | [Code](https://github.com/Shivanirudh/SAC-variant) |
+| **Artificial pancreas controller** | An RL-based control algorithm for an artificial-pancreas device (IIIT Bangalore course project). | [Details](https://shivanirudh.github.io/#pancreas) |
+| **Raaga.ai** | A deep-learning model that identifies a Carnatic raaga from audio alone, built with Zense, IIIT-B's open-source club. | [Hear the swaras](https://shivanirudh.github.io/#raaga) |
+| **University Finance Portal** | A Spring Boot and React app that simulates faculty logging in and carrying out financial transactions. | [Code](https://github.com/Shivanirudh/University-Finance-Portal) |
+| **Flight Delay Prediction** | Predicts whether a flight will be delayed, and by how much, comparing classifiers and regressors. | [Code](https://github.com/Shivanirudh/FlightDelayPrediction) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Try the interactive bits on my site
+
+- [Add evidence and watch a Bayesian belief narrow](https://shivanirudh.github.io/#bayes-demo)
+- [Tap the swaras of Shankarabharanam](https://shivanirudh.github.io/#raaga) (sound on)
+- [Hover a skill to see which projects use it](https://shivanirudh.github.io/#toolkit)
+- Press <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>K</kbd> on the site to jump anywhere
+
+### Toolkit
+
+**Languages** Python · C++ · C · Java · JavaScript · Bash · R · Scala · HTML & CSS<br>
+**GenAI** LLMs · RAG · agentic workflows<br>
+**ML & data** PyTorch · TensorFlow · Keras · scikit-learn · OpenCV · NumPy · pandas · Spark / PySpark · Hadoop · H2O.ai<br>
+**Web & tooling** Flask · React · Spring Boot · Git · GitHub Actions · Jenkins · Linux · Jupyter · Neo4j · D3
+
+### Say hi
+
+I'm open to project collaborations and open-source contributions, and always happy to talk research, ML, RL, basketball or endurance sports. The quickest way is [email](mailto:shivanirudh2001@gmail.com) or [LinkedIn](https://www.linkedin.com/in/shivanirudh-s-g/).
+
+<sub>The banner and the animation above are hand-made SVGs in this repo: no tracking, no third-party widgets.</sub>
