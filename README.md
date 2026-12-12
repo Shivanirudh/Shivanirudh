@@ -9,7 +9,7 @@
 
 </div>
 
-Hey! Shiva here. I'm a data scientist at [J.P. Morgan](https://www.jpmorganchase.com/), where I build RAG systems that help people find data across the organisation, and the agentic framework around them. I finished my M.Tech in Computer Science (AI/ML) at [IIIT Bangalore](https://www.iiitb.ac.in/) in 2025. Before that: an AI health-data tool at Everwell, and client-facing ML at Mad Street Den.
+Hey! Shiva here. I'm a data scientist at [JPMorganChase](https://www.jpmorganchase.com/), where I build RAG systems that help people find data across the organisation, and the agentic framework around them. I finished my M.Tech in Computer Science (AI/ML) at [IIIT Bangalore](https://www.iiitb.ac.in/) in 2025. Before that: an AI health-data tool at Everwell, and client-facing ML at Mad Street Den.
 
 I like problems where the model is the easy part: messy data, real users, and consequences when it's wrong.
 
